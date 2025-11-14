@@ -1,16 +1,22 @@
-## Hi there 👋
+# Collin Highwood
 
-<!--
-**chighwood/chighwood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, GitHub! 👋
 
-Here are some ideas to get you started:
+I'm Collin Highwood, a student at Brigham Young University-Idaho interested in computer science, data science, web development, machine learning, vibe coding. Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- I'm currently learning ... vibe coding and how it can help me learn and develope code faster.
+- My goals are to ... develope an API that is something that I will use on a weekly basis.
+- Ask me about ... my projects or future ideas I have.
+
+## Technologies and Tools
+
+- Familiar with: Python, Javascript, CSS, HTML, SQL, C++
+- Skills:
+
+## Let's Connect!
+
+- Here is my [LinkedIn]https://www.linkedin.com/in/collin-highwood-577684257/
+
+Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
