@@ -2,7 +2,7 @@
 
 Hello, GitHub! 👋
 
-I'm Collin Highwood, a student at Brigham Young University-Idaho interested in computer science, data science, web development, machine learning, vibe coding. Welcome to my GitHub profile!
+I'm Collin Highwood, a student at Brigham Young University-Idaho interested in computer science, data science, web development, machine learning, and vibe coding. Welcome to my GitHub profile!
 
 ## About Me
 
